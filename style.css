@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Centered Card */
+.card {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    text-align: center;
+
+    /* Rounded Corners */
+    border-radius: 15px;
+
+    /* Shadow */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+    transition: transform 0.3s ease;
+}
+
+/* Card Hover */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Heading */
+.card h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Paragraph */
+.card p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover Effect on Button */
+button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+    .card {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+}
